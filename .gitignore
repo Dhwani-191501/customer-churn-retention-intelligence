@@ -1,0 +1,14 @@
+# This keeps datasets, private credentials and generated model files out of your public GitHub repository.
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+data/raw/*
+data/processed/*
+models/*.pkl
+models/*.joblib
+.DS_Store
+Thumbs.db
